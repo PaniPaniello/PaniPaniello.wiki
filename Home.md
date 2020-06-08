@@ -6,4 +6,6 @@ The differential expression analysis performed gives us a total of 118 overexpre
 
 The heatmap shows that these differentially expressed genes allows us to differentiate between the analyzed tissues since the overexpressed genes in one of the tissues are barely expressed in the other one. Moreover, most of the overexpressed genes in either liver or brain are protein coding genes.
 
-![](file:///home/therea/tutorial/analysis/heatmap.brain_X_liver.pdf)
+![heatmap brain_x_liver-1](https://user-images.githubusercontent.com/62522202/84072374-5eade300-a9cf-11ea-91b5-d2179aa0cd1c.png)
+
+
